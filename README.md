@@ -34,3 +34,6 @@ to GitHub Pages. In the repo settings, set Pages > Source to "GitHub Actions".
 
 - Seeded random generator (mulberry32): https://github.com/bryc/code/blob/master/jshash/PRNGs.md#mulberry32
 - Asset data is illustrative and for teaching only.
+
+## AI Usage
+- Used to brainstorm, plan, understand nature of errors and mechanism for debugging
